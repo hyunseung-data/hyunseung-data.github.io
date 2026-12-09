@@ -23,5 +23,5 @@ I am applying to **Ph.D. programs** for Fall 2027.
 - **Firm Dynamics**  
   Firm heterogeneity, productivity and capital composition, firm adjustment to policy and technological shocks
 - **Organizational Economics**  
-  Organizational capabilities and intangible capital, workplace practices, entrepreneurship and innovation
+  Organizational capabilities and intangible capital, management practices, entrepreneurship and innovation
 
