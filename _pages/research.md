@@ -23,7 +23,6 @@ My research is in **labor economics** and **firm dynamics**. I study how workers
     </p>
     <ul class="research-links">
       <li><a href="/assets/files/MW_Paper.pdf">Draft</a>, November 2026 <span class="research-note">(writing sample)</span></li>
-      <li><a href="/assets/files/MW_Slides.pdf">Slides</a>, November 2026</li>
       <li>Presented at the WEAI 18th International Conference, April 2026</li>
     </ul>
   </div>
