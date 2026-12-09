@@ -21,7 +21,7 @@ I am applying to **Ph.D. programs** for Fall 2027.
 - **Labor Economics**  
   Minimum wages, worker reallocation and job ladders, gender gaps and the motherhood penalty
 - **Firm Dynamics**  
-  Firm heterogeneity, productivity and capital composition, firm growth and exit
+  Firm heterogeneity, productivity and capital composition, firm adjustment to policy and technological shocks
 - **Organizational Economics**  
-  Workplace amenities and practices, pay and wage setting within firms, employer–employee matching
+  Organizational capabilities and intangible capital, workplace practices, entrepreneurship and innovation
 
